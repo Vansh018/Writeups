@@ -8,6 +8,7 @@ All of my CTF writeups are listed below.
 - [PICOCTF — PLUMBING](writeups/PicoCTF/picoctf-plumbing/)
 
 ## THM
+- [TRYHACKME — SQ1-The Unwinnable Game AOC2026 Sidequest](writeups/THM/tryhackme-SQ1-The-Unwinnable-Game-AOC2026-Sidequest)
 - [TRYHACKME — AFTER HOURS](writeups/THM/tryhackme-after-hours)
 - [TRYHACKME — CHOCOLATE FACTORY WRITEUP](writeups/THM/tryhackme-chocolate-factory-writeup/)
 - [TRYHACKME — K2 The Base Camp](writeups/THM/tryhackme-k2-the-base-camp/)
