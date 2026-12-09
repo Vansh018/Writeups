@@ -9,7 +9,8 @@ All of my CTF writeups are listed below.
 
 ## THM
 - [TRYHACKME — SQ1-The Unwinnable Game AOC2026 Sidequest](writeups/THM/tryhackme-SQ1-The-Unwinnable-Game-AOC2026-Sidequest)
-- [TRYHACKME — SQ2-The Box Office AOC2026 Sidequest](writeups/THM/tryhackme-SQ1-Box-Office)
+- [TRYHACKME — SQ2-The Box Office AOC2026 Sidequest](writeups/THM/tryhackme-SQ2-Box-Office)
+- [TRYHACKME — SQ3-Doctors Orders AOC2026 Sidequest](writeups/THM/tryhackme-SQ3-Doctors-Orders)
 - [TRYHACKME — AFTER HOURS](writeups/THM/tryhackme-after-hours)
 - [TRYHACKME — CHOCOLATE FACTORY WRITEUP](writeups/THM/tryhackme-chocolate-factory-writeup/)
 - [TRYHACKME — K2 The Base Camp](writeups/THM/tryhackme-k2-the-base-camp/)
